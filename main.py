@@ -1,10 +1,11 @@
+import os
+import re
+from dataclasses import dataclass
 from typing import cast
+from urllib.parse import urljoin, urlparse
+
 import requests
 from bs4 import BeautifulSoup, ResultSet, Tag
-import re
-import os
-from dataclasses import dataclass
-from urllib.parse import urljoin, urlparse
 
 notice_title = re.compile("D\\d+N\\d+: .+")
 
